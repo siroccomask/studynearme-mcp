@@ -1,0 +1,27 @@
+{
+  "name": "studynearme-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for Study Near Me — find laptop-friendly independent U.S. coffee shops graded A+ to F for Wi-Fi, outlets, seating, and evening hours.",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "studynearme-mcp": "./bin/studynearme-mcp.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "coffee-shops",
+    "remote-work",
+    "study-spots",
+    "claude-code",
+    "cursor"
+  ],
+  "homepage": "https://studynearme.com/",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/siroccomask/studynearme-mcp.git"
+  }
+}
