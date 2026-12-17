@@ -1,5 +1,7 @@
 # Study Near Me MCP
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-siroccomask-studynearme-mcp-4014f7e8/badge.svg)](https://www.tensorblock.co/mcp/servers/github-siroccomask-studynearme-mcp-4014f7e8)
+
 Model Context Protocol (MCP) server for [Study Near Me](https://studynearme.com/) — find laptop-friendly independent U.S. coffee shops graded **A+ to F** from customer reviews for Wi-Fi, power outlets, seating, laptop policies, acoustics, and evening hours.
 
 Free, read-only, no API key required. Works directly over **Streamable HTTP** (`https://studynearme.com/mcp`) or via the zero-dependency local **stdio bridge** in this repository.
